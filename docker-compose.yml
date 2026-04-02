@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  ml-service:
+    build: .
+    ports:
+      - "8000:8000"
+
+  api:
+    build: ./FraudAPI
+    ports:
+      - "5039:8080"
+    depends_on:
+      - ml-service

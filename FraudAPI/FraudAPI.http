@@ -1,0 +1,9 @@
+@FraudAPI_HostAddress = http://localhost:5039
+
+GET {{FraudAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+POST {{FraudAPI_HostAddress}}/api/fraud/predict/
+Content-Type: application/json
+
+###

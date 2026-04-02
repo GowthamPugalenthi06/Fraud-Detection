@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "GH0fGd6JUC0qP66HF+UIzy08Qy88iXsetYDkL1AnHik=",
+  "Source": "FraudAPI",
+  "BasePath": "_content/FraudAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
