@@ -6,3 +6,6 @@
     -0.018307, 0.277838, -0.110474, 0.066928,
     0.128539, -0.189115, 0.133558, -0.021053,
     149.62, 0.0
+
+
+dataset - https://media.geeksforgeeks.org/wp-content/uploads/20240904104950/creditcard.csv
